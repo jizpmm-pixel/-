@@ -1,0 +1,8 @@
+{
+	"appId": "uz.darskuzatuvi.pro",
+	"appName": "Dars Kuzatuvi Pro",
+	"webDir": "dist",
+	"android": {
+		"allowMixedContent": false
+	}
+}

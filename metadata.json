@@ -1,0 +1,6 @@
+{
+  "name": "Dars Kuzatuvi Pro",
+  "description": "Dars kuzatuvi va o'qituvchi faoliyatini baholash uchun mobil ilova.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
